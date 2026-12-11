@@ -44,7 +44,7 @@ body {
 
 ::selection {
   background: #C99A3B;
-  color: #FBF7EF;
+  color: #000000;
 }
 
 :focus-visible {
