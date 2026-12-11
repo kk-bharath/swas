@@ -19,7 +19,7 @@ export default function Home() {
       <section className="relative mx-auto flex min-h-[calc(100vh-8rem)] max-w-4xl flex-col items-center justify-center px-6 pb-20 pt-10 text-center lg:px-10">
         <div className="mb-8 flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-gold">
           <span className="h-2 w-2 animate-pulse rounded-full bg-gold" />
-          Website maintenance
+          Website maintenance test case 1
         </div>
 
         <h1 className="max-w-3xl font-display text-5xl leading-[1.05] sm:text-6xl lg:text-7xl">
